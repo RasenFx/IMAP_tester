@@ -1,0 +1,49 @@
+# === IDE: PhpStorm / IntelliJ ===
+.idea/
+*.iml
+
+# === IDE: VS Code ===
+.vscode/
+
+# === Claude Code ===
+.claude/
+
+# === PHP / Composer (por si se añaden dependencias en el futuro) ===
+/vendor/
+composer.phar
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# === Configuración local / secretos ===
+# No versionar credenciales ni configuración específica del entorno.
+.env
+.env.local
+*.local.php
+config.local.php
+
+# === Logs y temporales ===
+*.log
+logs/
+*.cache
+*.tmp
+tmp/
+
+# === Sistema operativo ===
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+*~
+.directory
+
+# === Backups y archivos del editor ===
+*.bak
+*.swp
+*.swo
+*~
